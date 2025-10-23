@@ -1,0 +1,12 @@
+{
+  "name": "teste-api-ebac-thiago",
+  "version": "1.0.0",
+  "description": "Exercício Módulo 14 - Automação API (EBAC) - Thiago",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^12.0.0"
+  }
+}
